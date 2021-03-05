@@ -2,11 +2,11 @@ This simple LED clock module uses a highly stable DS3231 real-time clock for tim
 
 ### Features
 
-1. Can powerup using 5V or 3V DC power source.
+1. Can power-up using a 5V or 3V DC power source.
 1. Work with commonly available 14.2mm (0.56 inch) 4-digit seven-segment display units.
 1. No additional hardware modules or software needed.
 1. Battery backup to keep current time and alarm settings.
 1. Detachable seven-segment display unit.
 1. Open collector alarm output terminal.
-1. Dimension: 
-1. Weight (without seven-segment display unit and battery): 
+1. Dimension: 65.4mm × 29.5mm
+1. Weight (without seven-segment display unit and battery): 13g (approx.)
