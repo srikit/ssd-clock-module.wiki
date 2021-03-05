@@ -9,4 +9,4 @@ This simple LED clock module uses a highly stable DS3231 real-time clock for tim
 1. Detachable seven-segment display unit.
 1. Open collector alarm output terminal.
 1. Dimension: 65.4mm × 29.5mm
-1. Weight (without seven-segment display unit and battery): 13g (approx.)
+1. Weight (without seven-segment display unit and lithium button cell): 13g (approx.)
