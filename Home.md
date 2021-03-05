@@ -1,3 +1,5 @@
+![Front view of the Clock Module](images/doc-cover-clockmod-front-small.jpg "Front view of the Clock Module")
+
 This simple LED clock module uses a highly stable DS3231 real-time clock for timekeeping. The RTC and alarm are control by the STM8S103 microcontroller. This module also provides a slot to install a small CR1220 type battery to back up the time and alarm configuration.
 
 ### Features
