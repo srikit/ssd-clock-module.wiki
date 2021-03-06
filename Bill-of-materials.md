@@ -13,8 +13,8 @@ The following tables contain components needed to assemble the USB display modul
 | C202                                           | 1MFD - 16V Ceramic Capacitor                        | SMD 0805 | 1        |                                      |
 | D401                                           | 3mm Green LED                                       | THT      | 1        |                                      |
 | SW201, SW202, SW203                            | 6mm x 6mm Tactile Switch                            | THT      | 3        | Stem height : 9.5mm or higher        |
-| BT401                                          | CR1220 battery holder                               | SMD      | 1        | BC501SM                              |
-| J101                                           | 3.5mm - 2 Pin Fixed Terminal Block                  | THT      | 1        | Wurth 691214110002S                  |
+| BT401                                          | CR1220 battery holder                               | SMD      | 1        | [BC501SM](https://www.memoryprotectiondevices.com/datasheets/BC501SM-datasheet.pdf)                              |
+| J101                                           | 3.5mm - 2 Pin Fixed Terminal Block                  | THT      | 1        | [Wurth 691214110002S](https://www.we-online.com/catalog/datasheet/691214110002.pdf)                  |
 | J401                                           | 2.54mm - 2 Pin Single Row Pin Header                | THT      | 1        |                                      |
 | JP101                                          | 2.54mm - 3 Pin Single Row Pin Header                | THT      | 1        | Include 1 shunt jumper               |
 | Q301, Q302, Q303, Q304, Q401                   | [MMBT3904](https://www.diodes.com/assets/Datasheets/ds30036.pdf)                                            | SOT-23   | 5        |                                      |
