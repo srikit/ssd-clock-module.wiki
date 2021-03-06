@@ -28,7 +28,7 @@ To adjust the alarm, long-press the _DOWN_ button and wait until the hours and _
 
 Press the _DOWN_ button to activate and deactivate the alarm. The alarm status is indicated by the _ALARM_ LED (_D401_).
 
-To mute or for the temporary deactivation, press the _MODE_ button. In this state, the alarm got activated again on its next trigger point. 
+To mute or for the temporary deactivation, press the _MODE_ button. In this state, the alarm got activate again on its next trigger point. 
 
 ### Notes
 
