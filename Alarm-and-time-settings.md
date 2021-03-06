@@ -6,7 +6,7 @@ To change between the display modes, press the _UP_ button.
 
 ### Change time
 
-To adjust the time, long-press the _UP_ button and wait until the hours got to blink.
+To adjust the time, hold down the _UP_ button and wait until the system enters into edit-mode. In edit-mode, each time component starts to flash.
 
 1. To change the hour, press the _UP_ or _DOWN_ buttons.
 1. After setting up the hours, press the _MODE_ button to adjust the minutes.
@@ -16,7 +16,7 @@ To adjust the time, long-press the _UP_ button and wait until the hours got to b
 
 ### Change alarm
 
-To adjust the alarm, long-press the _DOWN_ button and wait until the hours and _ALARM_ LED got to blink.
+To adjust the alarm, hold down the _DOWN_ button and wait until the system enters into edit-mode. In edit-mode, each time component starts to flash with the _ALARM_ LED.
 
 1. To change the hour, press the _UP_ or _DOWN_ buttons.
 1. After setting up the hours, press the _MODE_ button to adjust the minutes.
@@ -32,4 +32,4 @@ To mute or for the temporary deactivation, press the _MODE_ button. In this stat
 
 ### Notes
 
-In all the above edit modes, the system automatically reset if it is idle for more than 15 seconds.
+In all the above edit-modes, the system automatically reset if it is idle for more than 15 seconds.
