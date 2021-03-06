@@ -16,11 +16,14 @@ To adjust the time, long-press the _UP_ button and wait until the hours got to b
 
 ### Change alarm
 
-
-To adjust the alarm, long-press the _DOWN_ button and wait until the hours got to blink.
+To adjust the alarm, long-press the _DOWN_ button and wait until the hours and _ALARM LED_ got to blink.
 
 1. To change the hour, press the _UP_ or _DOWN_ buttons.
 1. After setting up the hours, press the _MODE_ button to adjust the minutes.
 1. Again use the _UP_ or _DOWN_ buttons to change the minutes.
 1. After setting up minutes, press the _MODE_ button again to adjust the seconds.
 1. Use the _UP_ or _DOWN_ buttons to change the seconds and press the _MODE_ button to save the alarm trigger time.
+
+### Activate and deactivate the alarm
+
+Press the _DOWN_ button to activate and deactivate the alarm. The alarm status is indicated by the _ALARM LED_ (_D401_).
