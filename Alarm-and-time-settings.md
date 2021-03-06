@@ -30,4 +30,4 @@ Press the _DOWN_ button to activate and deactivate the alarm. The alarm status i
 
 ### Notes
 
-In all the above edit modes, the system may automatically reset if the user action does not occur for 15 seconds.
+In all the above edit modes, the system automatically reset if it is idle for more than 15 seconds.
