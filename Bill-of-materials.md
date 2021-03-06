@@ -17,11 +17,11 @@ The following tables contain components needed to assemble the USB display modul
 | J101                                           | 3.5mm - 2 Pin Fixed Terminal Block                  | THT      | 1        | Wurth 691214110002S                  |
 | J401                                           | 2.54mm - 2 Pin Single Row Pin Header                | THT      | 1        |                                      |
 | JP101                                          | 2.54mm - 3 Pin Single Row Pin Header                | THT      | 1        | Include 1 shunt jumper               |
-| Q301, Q302, Q303, Q304, Q401                   | MMBT3904                                            | SOT-23   | 5        |                                      |
-| U101                                           | AMS1117-3.3                                         | SOT-223  | 1        |                                      |
-| U201                                           | STM8S103F3P3                                        | TSSOP-20 | 1        |                                      |
-| U301                                           | 74HC595                                             | SOP-16   | 1        |                                      |
-| U401                                           | DS3231M                                             | SOIC-16W | 1        |                                      |
+| Q301, Q302, Q303, Q304, Q401                   | [MMBT3904](https://www.diodes.com/assets/Datasheets/ds30036.pdf)                                            | SOT-23   | 5        |                                      |
+| U101                                           | [AMS1117-3.3](http://www.advanced-monolithic.com/pdf/ds1117.pdf)                                        | SOT-223  | 1        |                                      |
+| U201                                           | [STM8S103F3P3](https://www.st.com/resource/en/datasheet/stm8s103f3.pdf)                                        | TSSOP-20 | 1        |                                      |
+| U301                                           | [74HC595](https://www.ti.com/lit/ds/scls041i/scls041i.pdf)                                             | SOP-16   | 1        |                                      |
+| U401                                           | [DS3231M](https://datasheets.maximintegrated.com/en/ds/DS3231M.pdf)                                             | SOIC-16W | 1        |                                      |
 | U302                                           | 14.2mm 4 Digit Common Cathode Seven Segment Display | THT      | 1        |                                      |
 |                                                | 2.54mm - 6 Pin SIP Socket                           | THT      | 2        | Socket to attach U302 display module |
 |                                                | CR1220 3V Lithium Button Cell                       |          | 1        | Battery for BT401                    |
