@@ -1,0 +1,1 @@
+The following tables contain components needed to assemble the USB display module. To overcome the PCB manufacturing cost and reduce the board size, we use many surface-mounted parts in this module.
