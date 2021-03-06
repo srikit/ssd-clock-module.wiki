@@ -20,7 +20,7 @@ The compiled firmware file is also available to download at the [release](https:
 
 ### Flash firmware
 
-To flash the firmware attach ST-LINK/V2 USB programmer to the TP201 using a 4-pin pogo probe cable. 
+To flash the firmware attach ST-LINK/V2 USB programmer to the _TP201_ using a 4-pin pogo probe cable. 
 
 ![Firmware upload ports](images/firmware-upload-con.jpg)
 
@@ -29,7 +29,8 @@ If the STM8S103 chip is not flash with this firmware before, issue the following
       make fuse
       make flash-fuse
 
-To flash the firmware issue the following command:
+To flash the firmware, issue the following command:
 
       make flash
 
+If the firmware update fails, cut-and-open the _JP201_ jumper and flash the MCU. After the firmware update, close the _JP201_ jumper again.
