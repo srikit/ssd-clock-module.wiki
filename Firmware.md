@@ -5,7 +5,7 @@ Following software and hardware components are necessary to compile the clock mo
 * ST-LINK/V2 USB debugger / programmer.
 * 2.54mm 4 pin pogo probe cable / adapter.
 * [SDCC (Small Device C Compiler)](http://sdcc.sourceforge.net/) 3.8 or newer version.
-* [stm8flash](https://github.com/vdudouyt/stm8flash) utility
+* [stm8flash](https://github.com/vdudouyt/stm8flash) utility.
 
 This firmware is developed in a Linux environment, and therefore it is recommended to use a Linux-based system to build the firmware. 
 
