@@ -8,12 +8,8 @@ To change between the display modes, press the _UP_ button.
 
 To adjust the time, long-press the _UP_ button and wait until the hours got to blink.
 
-To change the hour, press the _UP_ or _DOWN_ buttons.
-
-After setting up the hours, press the _MODE_ button to adjust the minutes.
-
-Again use the _UP_ or _DOWN_ buttons to change the minutes.
-
-After setting up minutes, press the _MODE_ button again to adjust the seconds.
-
-Use the _UP_ or _DOWN_ buttons to change the seconds and press the _MODE_ button again to save time.
+1. To change the hour, press the _UP_ or _DOWN_ buttons.
+1. After setting up the hours, press the _MODE_ button to adjust the minutes.
+1. Again use the _UP_ or _DOWN_ buttons to change the minutes.
+1. After setting up minutes, press the _MODE_ button again to adjust the seconds.
+1. Use the _UP_ or _DOWN_ buttons to change the seconds and press the _MODE_ button again to save time.
