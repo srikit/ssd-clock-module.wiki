@@ -9,7 +9,7 @@ Following software and hardware components are necessary to compile the clock mo
 
 This firmware is developed in a Linux environment, and therefore it is recommended to use a Linux-based system to build the firmware. 
 
-After the installation of the above software components, issues the following command to compile the firmware:
+After the installation of the above software components, issue the following commands to compile the firmware:
 
       cd firmware
       make
