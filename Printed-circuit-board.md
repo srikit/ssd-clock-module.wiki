@@ -12,3 +12,11 @@ The parameters to manufacture the PCB is in the below table:
 | Copper weight    | 1 oz             |
 | Surface finish   | HASL lead-free   |
 | PCB solder mask  | Blue             |
+
+3D model of the PCB is illustrated below:
+
+**Front view:**
+[[images/pcb-top-render.jpg]]
+
+**Back view:**
+[[images/pcb-bottom-render.jpg]]
