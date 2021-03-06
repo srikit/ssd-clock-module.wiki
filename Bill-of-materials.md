@@ -1,6 +1,6 @@
 The following tables contain components needed to assemble the USB display module. To overcome the PCB manufacturing cost and reduce the board size, we use many surface-mounted parts in this module.
 
-| Symbol                                         | Value                                               | Package  | Quantity | Notes                                |
+| Designator                                     | Value                                               | Package  | Quantity | Notes                                |
 |------------------------------------------------|-----------------------------------------------------|----------|----------|--------------------------------------|
 | R201, R301, R302, R303, R304, R404             | 10K - 5% Resistor                                   | SMD 0805 | 6        |                                      |
 | R305, R306, R307, R308, R309, R310, R311, R312 | 330R - 5% Resistor                                  | SMD 0805 | 8        |                                      |
