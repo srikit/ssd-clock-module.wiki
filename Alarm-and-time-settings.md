@@ -27,3 +27,7 @@ To adjust the alarm, long-press the _DOWN_ button and wait until the hours and _
 ### Activate and deactivate the alarm
 
 Press the _DOWN_ button to activate and deactivate the alarm. The alarm status is indicated by the _ALARM_ LED (_D401_).
+
+### Notes
+
+In all the above edit modes, the system may automatically reset if the user action does not occur for 15 seconds.
