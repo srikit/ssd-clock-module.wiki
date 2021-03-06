@@ -1,5 +1,21 @@
 ### Building the firmware
 
+Following software and hardware components are necessary to compile the clock module firmware:
 
+* ST-LINK/V2 USB debugger / programmer.
+* 2.54mm 4 pin pogo probe cable / adapter.
+* [SDCC (Small Device C Compiler)](http://sdcc.sourceforge.net/) 3.8 or newer version.
+* [stm8flash](https://github.com/vdudouyt/stm8flash) utility
+
+This firmware is developed in a Linux environment, and therefore it is recommended to use a Linux-based system to build the firmware. 
+
+After the installation of the above software components, issues the following command to compile the firmware:
+
+      cd firmware
+      make
+
+After the successful compilation, the `ssdclock.ihx` file may need to generate in the firmware directory.
+
+The compiled firmware file is also available to download at the [release](https://github.com/srikit/ssd-clock-module/releases) section of this project repository.
 
 ### Flash firmware
