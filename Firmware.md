@@ -16,7 +16,7 @@ After the installation of the above software components, issue the following com
 
 After the successful compilation, the `ssdclock.ihx` file may need to generate in the firmware directory.
 
-The compiled firmware file is also available to download at the [release](https://github.com/srikit/ssd-clock-module/releases) section of this project repository.
+The compiled firmware files are also available to download at the [release](https://github.com/srikit/ssd-clock-module/releases) section of this project repository.
 
 ### Flash firmware
 
