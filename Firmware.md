@@ -19,3 +19,7 @@ After the successful compilation, the `ssdclock.ihx` file may need to generate i
 The compiled firmware file is also available to download at the [release](https://github.com/srikit/ssd-clock-module/releases) section of this project repository.
 
 ### Flash firmware
+
+To flash the firmware attach ST-LINK/V2 USB programmer to the TP201 using a 4 pin pogo probe cable. 
+
+![Firmware upload ports](images/firmware-upload-con.jpg)
