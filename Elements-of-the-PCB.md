@@ -26,6 +26,6 @@
 
 10. Connector to provide 5V DC input.
 
-11. Power source selector: Shunt this jumper between _1 - 2_ to use the 5V DC input provided through the _J101_ (Refer element **10**). To use the 3V battery (Refer element **8**), change this jumper to position _2 - 3_.
+11. Power source selector: Shunt this jumper between _1 - 2_ to use the 5V DC input provided through the _J101_ [**10**]. To use the 3V battery [**8**], change this jumper to position _2 - 3_.
 
 12. CR1220 lithium button cell to backup the system time and alarm configuration.
