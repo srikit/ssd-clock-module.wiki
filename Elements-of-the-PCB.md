@@ -21,3 +21,11 @@
 ### Bottom side
 
 ![PCB Bottom view](images/bottom-pcb-ids.jpg)
+
+9. In-circuit programming port to attach the ST-LINK/V2 USB debugger/programmer. (Refer [Firmware](Firmware) section of this documentation for more details.)
+
+10. Connector to provide 5V DC input.
+
+11. Power source selector: Shunt this jumper between 1 - 2 to use the 5V DC input provided through the J101 (Refer element 10). To use the 3V battery (Refer element 8), change this jumper to position 2 - 3.
+
+12. CR1220 lithium button cell to backup the system time and alarm configuration.
