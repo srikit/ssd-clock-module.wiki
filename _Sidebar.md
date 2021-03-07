@@ -1,0 +1,8 @@
+- [Bill of materials](Bill-of-materials)
+- [Printed circuit board](Printed-circuit-board)
+- [Firmware](Firmware)
+- [Elements of the PCB](Elements-of-the-PCB)
+- [Wiring diagrams](Wiring-diagrams)
+- [Alarm and time settings](Alarm-and-time-settings)
+- [Dimensions and measurements](Dimensions-and-measurements)
+- [License](License)
