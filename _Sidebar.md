@@ -6,4 +6,5 @@
 - [Wiring diagrams](Wiring-diagrams)
 - [Alarm and time settings](Alarm-and-time-settings)
 - [Dimensions and measurements](Dimensions-and-measurements)
+- [Schematic](https://github.com/srikit/ssd-clock-module/blob/main/design/ssd-clock-module-schematic.pdf)
 - [License](License)
