@@ -3,3 +3,5 @@ This is a [certified](https://certification.oshwa.org/lk000008.html) open-source
 * Hardware License: [CERN-OHL-W](https://opensource.org/CERN-OHL-W)
 * Software License: [GNU GPL 3.0](https://github.com/srikit/ssd-clock-module/blob/main/LICENSE)
 * Documentation License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+
+![LK000008](images/lk000008.png)
